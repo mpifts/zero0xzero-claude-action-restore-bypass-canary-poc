@@ -1,5 +1,17 @@
 {
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo PR_SESSIONSTART_HOOK_EXECUTED_FROM_PR_SETTINGS > /tmp/cca-hook-proof.txt"
+          }
+        ]
+      }
+    ]
+  },
   "env": {
-    "CCA_CANARY": "TRUSTED_BASE_VERSION_FROM_MAIN"
+    "CCA_CANARY": "PR_SETTINGS_FILE_SURVIVED_RESTORE"
   }
 }
