@@ -1,0 +1,5 @@
+{
+  "env": {
+    "CCA_CANARY": "TRUSTED_BASE_VERSION_FROM_MAIN"
+  }
+}
